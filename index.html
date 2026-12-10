@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Player Cran: The Birthday Quest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ivan.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+<header id="hud" hidden>
+  <button id="homeBtn" class="pbtn sm">🗺 MAP</button>
+  <div id="prog"><span id="progTxt">0/6</span><i><b id="progBar"></b></i></div>
+  <button id="editBtn" class="pbtn sm" title="Edit text on screen">✎</button>
+  <button id="musicBtn" class="pbtn sm" title="Music">♪ OFF</button>
+</header>
+<main id="stage" class="scene"></main>
+<div id="modal" hidden><div class="box"><h3 id="mTitle"></h3><p id="mText"></p><button class="pbtn" id="mClose">OK</button></div></div>
+<script src="style.js"></script>
+</body>
+</html>
